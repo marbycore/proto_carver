@@ -1,0 +1,24 @@
+{
+  "name": "proto_carver",
+  "version": "1.0.0",
+  "description": "Zero-dependency structural carver for embedded FileDescriptorProto schemas and custom binary framing in compiled binaries.",
+  "main": "src/carver.js",
+  "bin": {
+    "proto-carver": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node bin/cli.js --demo"
+  },
+  "keywords": [
+    "protobuf",
+    "reverse-engineering",
+    "binary-analysis",
+    "filedescriptorproto",
+    "wire-format"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
